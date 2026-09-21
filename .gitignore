@@ -4,7 +4,6 @@ build
 coverage
 .tmp/
 
-.env*
 !.env.example
 **/.env*
 !**/.env.example
@@ -30,3 +29,8 @@ data/backups/
 docs/*.pptx
 !docs/PurposeMesh-Executive-Architecture-Briefing.pptx
 docs/*.pptx.inspect.ndjson
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
